@@ -32,9 +32,11 @@ Copyright (c) 2026 AN6REA. All rights reserved.
      "One UI"는 삼성전자의 상표이며, 호환 대상을 설명하기 위해서만 사용했습니다.
    - 프로그램 안의 휴대전화 화면 그림은 설정 방법을 설명하기 위해 새로 그린 안내용
      이미지이며, 실제 화면과 다를 수 있습니다.
-   - 이 프로그램은 사용자의 선택에 따라 Google의 Android SDK Platform-Tools(ADB)를
-     Google 공식 서버에서 내려받아 사용합니다. 해당 도구에는 Google의 약관이 적용됩니다.
-     "Android"는 Google LLC의 상표입니다.
+   - 이 프로그램은 Google의 Android SDK Platform-Tools(ADB)를 포함하거나 재배포하지
+     않습니다. 사용자가 프로그램 안에서 Google의 Android SDK 약관
+     (https://developer.android.com/studio/terms)에 동의한 경우에만, Google 공식
+     서버에서 해당 도구를 사용자의 PC로 직접 내려받습니다. 해당 도구의 사용에는
+     Google의 약관이 적용됩니다. "Android"는 Google LLC의 상표입니다.
    - 안내 이미지에는 SIL Open Font License 1.1로 배포되는 Noto Sans KR 글꼴이
      사용되었습니다.
 

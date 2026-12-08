@@ -27,7 +27,7 @@ One UI 업데이트 뒤 다시 켜진 카메라 셔터음(찰칵 소리)을, PC�
 1. 위의 **다운로드** 버튼을 눌러 `GalaxyShutterToggle.zip`을 받습니다.
 2. 압축을 풀고 `GalaxyShutterToggle.exe`를 실행합니다.
 3. "Windows의 PC 보호" 창이 뜨면 **추가 정보**를 누른 다음 **실행**을 누릅니다. 개인이 만든 프로그램이라 서명이 없어서 나오는 안내입니다.
-4. 처음 실행하면 "ADB 도구 설치가 필요합니다"가 보입니다. **ADB 도구 자동 설치**를 누르면 Google 공식 서버에서 필요한 도구를 내려받습니다.
+4. 처음 실행하면 "ADB 도구 설치가 필요합니다"가 보입니다. [Google의 Android SDK 약관](https://developer.android.com/studio/terms)을 확인하고 동의에 체크한 다음 **ADB 도구 자동 설치**를 누르면, Google 공식 서버에서 필요한 도구를 내려받습니다.
 
 ## 사용 방법
 
@@ -105,4 +105,4 @@ One UI를 업데이트하면 설정이 초기화될 수 있습니다. 같은 방
 
 © 2026 AN6REA. 개인 사용과 원본 그대로의 무료 전달은 허용되며, 판매·수정·역설계는 허용되지 않습니다. 소스 코드는 공개하지 않습니다. 자세한 내용은 [LICENSE.txt](LICENSE.txt)를 참고하세요.
 
-"Samsung", "Galaxy", "One UI"는 삼성전자의 상표이고 "Android"는 Google LLC의 상표입니다. ADB 도구(Android SDK Platform-Tools)에는 Google의 약관이 적용됩니다.
+"Samsung", "Galaxy", "One UI"는 삼성전자의 상표이고 "Android"는 Google LLC의 상표입니다. ADB 도구(Android SDK Platform-Tools)는 이 프로그램에 포함되어 있지 않으며, 사용자가 Google의 약관에 동의한 뒤 Google 공식 서버에서 직접 내려받습니다.
